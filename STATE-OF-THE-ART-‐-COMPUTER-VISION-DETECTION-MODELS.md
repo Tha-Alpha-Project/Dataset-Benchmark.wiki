@@ -182,3 +182,18 @@ TeamTrack Benchmark
 [YOLOv8 by Ultralytics](https://github.com/ultralytics/ultralytics)
 
 [SportsMOT Dataset](https://github.com/SportsMOT/SportsMOT)
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Dataset | Descripción | Tamaño | Anotaciones
+-- | -- | -- | --
+TeamTrack (CVPRW 2024) | Videos multideporte (fútbol, basket, balonmano) | 279,900 frames, 4.37M cajas | Seguimiento multi-objeto
+SportsMOT (2022) | Baloncesto, fútbol y voleibol | 150,000 frames | Detección de jugadores
+DeepSportRadar | Baloncesto indoor, cámaras fijas (Keemotion) | 1,456 imágenes | Segmentación de jugadores y balón
+TrackID3x3 (2025) | Baloncesto 3x3, indoor/outdoor/drone | 155,797 frames | Cajas, ID, pose (10 keypoints)
+DeepSport | Detección y seguimiento en partidos de basket | Variable | Jugadores, balón (público parcial)
+
+</body></html><!--EndFragment-->
+</body>
+</html>
